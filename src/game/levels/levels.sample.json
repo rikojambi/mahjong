@@ -1,0 +1,72 @@
+[
+  {
+    "id": "level-1",
+    "number": 1,
+    "name": "Langkah Pertama",
+    "difficulty": "pemula",
+    "layoutId": "turtle",
+    "seed": "mhjp-level-1-pemula-turtle",
+    "timeLimitMs": null,
+    "moveTarget": 90,
+    "bonus": false,
+    "xpReward": 60,
+    "maxHints": 5,
+    "maxShuffles": 3
+  },
+  {
+    "id": "level-2",
+    "number": 2,
+    "name": "Bambu Kecil",
+    "difficulty": "pemula",
+    "layoutId": "pyramid",
+    "seed": "mhjp-level-2-pemula-pyramid",
+    "timeLimitMs": null,
+    "moveTarget": 90,
+    "bonus": false,
+    "xpReward": 60,
+    "maxHints": 5,
+    "maxShuffles": 3
+  },
+  {
+    "id": "level-10",
+    "number": 10,
+    "name": "Bonus: Hadiah Pertama",
+    "difficulty": "pemula",
+    "layoutId": "fortress",
+    "seed": "mhjp-level-10-pemula-fortress",
+    "timeLimitMs": null,
+    "moveTarget": 86,
+    "bonus": true,
+    "xpReward": 140,
+    "maxHints": 5,
+    "maxShuffles": 3
+  },
+  {
+    "id": "level-25",
+    "number": 25,
+    "name": "Menara Bambu",
+    "difficulty": "mudah",
+    "layoutId": "dragon",
+    "seed": "mhjp-level-25-mudah-dragon",
+    "timeLimitMs": 375000,
+    "moveTarget": 87,
+    "bonus": false,
+    "xpReward": 80,
+    "maxHints": 4,
+    "maxShuffles": 2
+  },
+  {
+    "id": "level-120",
+    "number": 120,
+    "name": "Bonus: Bonus Senja",
+    "difficulty": "ahli",
+    "layoutId": "turtle",
+    "seed": "mhjp-level-120-ahli-turtle",
+    "timeLimitMs": 240000,
+    "moveTarget": 74,
+    "bonus": true,
+    "xpReward": 300,
+    "maxHints": 1,
+    "maxShuffles": 1
+  }
+]

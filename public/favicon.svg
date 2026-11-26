@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Mahjong Pro Indonesia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#032b26"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.32" cy="0.26" r="0.75">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe9e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <rect x="116" y="108" width="287" height="317" rx="46" fill="#021714" opacity="0.26"/>
+  <rect x="113" y="97" width="287" height="317" rx="46" fill="url(#tile)" stroke="#b9cdc3" stroke-width="3"/>
+  <path d="M193 332 L193 183 L256 271 L320 183 L320 332"
+        fill="none" stroke="#065f46" stroke-width="24"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M222 357 H291" fill="none" stroke="#c28a21" stroke-width="5" stroke-linecap="round"/>
+</svg>
